@@ -17,3 +17,4 @@
 构建重试：run 1 因 macOS runner 容量不足未被分配（job cancelled，无代码错误），此提交重新触发构建。
 run 2 同样因 runner 未分配被取消，再次重新触发。
 run 3 同样因 runner 未分配被取消，再次重新触发。
+run 4 同样因 runner 未分配被取消，再次重新触发。
