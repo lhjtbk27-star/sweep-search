@@ -1,0 +1,38 @@
+# 一扫即搜 SweepSearch (XcodeGen)
+name: SweepSearch
+options:
+  bundleIdPrefix: com.sweepsearch
+  deploymentTarget:
+    iOS: "26.0"
+targets:
+  SweepSearch:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - Resources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: 一扫即搜
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        CFBundleName: SweepSearch
+        CFBundleIconName: AppIcon
+        UILaunchStoryboardName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSCameraUsageDescription: 一扫即搜需要相机，拍下眼前的东西来识图搜索。
+        NSPhotoLibraryUsageDescription: 一扫即搜需要访问相册，选一张照片来识图搜索。
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sweepsearch.app
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
