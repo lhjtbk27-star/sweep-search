@@ -15,3 +15,4 @@
 改名：`Sources/SweepSearchApp.swift` 的 `AppConfig.displayName` + `project.yml` 的 `CFBundleDisplayName`。
 
 构建重试：run 1 因 macOS runner 容量不足未被分配（job cancelled，无代码错误），此提交重新触发构建。
+run 2 同样因 runner 未分配被取消，再次重新触发。
